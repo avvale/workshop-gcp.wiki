@@ -29,4 +29,6 @@ Con el siguiente comando crearíamos la base de datos _workshop-db_ en nuestro s
 
 `gcloud sql databases create workshop-db --instance=workshop-server-db --charset=utf8 --collation=utf8_general_ci`
 
+Para finalizar esta parte pasamos a crear nuestro schema de base de datos.
 
+`gcloud sql import sql workshop-server-db ./mysql-schema.sql -d workshop-db --user=root`
