@@ -25,7 +25,7 @@ Toca la hora de establecer nuestro componente de persistencia, para este caso he
 `gcloud sql instances create workshop-server-db --tier=db-f1-micro --region=europe-west1`
 
 En este caso gcloud es el comando de consola que gestiona la mayor parte de recursos de GCP, en este caso lo usaremos para crear nuestro servidor de base de datos bajo los parámetros _sql instances create_ dando el nombre de _workshop-server-db_ a nuestra instancia sobre una máquina tipo _db-f1-micro_ y ubicado en la región _europe-west1_.
-Con el siguiente comando crearíamos la base de datos _workshop-db_ en nuestro servidor
+Con el siguiente comando crearíamos la base de datos _workshop-db_ en nuestro servidor.
 
 `gcloud sql databases create workshop-db --instance=workshop-server-db --charset=utf8 --collation=utf8_general_ci`
 
