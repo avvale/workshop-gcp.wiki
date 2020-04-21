@@ -18,3 +18,10 @@ Estamos usando la utilidad de consola de gsutil, encargada de la gestión de Clo
 Para manjar de forma fácil nuestro bucket vamos a exportar su identificador a la variable _GCLOUD_BUCKET_ así estará disponible para nuestros comandos.
 
 `export GCLOUD_BUCKET=$DEVSHELL_PROJECT_ID-media`
+
+# Creando un servidor de base de datos MySQL
+Toca la hora de establecer nuestro componente de persistencia, para este caso hemos seleccionado una MySQL pero disponemos muchas más alternativas tanto SQL como noSQL.
+
+`gcloud sql instances create workshop-instance --tier=db-f1-micro --region=europe-west1`
+
+en esta caso gcloud es el comando de consola que gestiona la mayor parte de recursos de GCP, en este caso lo usaremos para crear nuestro servidor de base de datos bajo los parámetros _sql instances create_ dando el nombre de _workshop_ a nuestra instancia con un tipo de máquina _db-f1-micro_ y ubicado en la región _europe-west1_.
